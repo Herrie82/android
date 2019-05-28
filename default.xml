@@ -69,7 +69,8 @@
     <project path="external/flac" name="platform/external/flac" groups="pdk" remote="aosp" />
     <project path="external/freetype" name="platform/external/freetype" groups="pdk" remote="aosp" />
     <project path="external/fsck_msdos" name="android_external_fsck_msdos" groups="pdk-cw-fs" remote="los" />
-    <project path="external/fuse" name="platfrom/external/fuse" remote="aosp" />
+<!-- fuse seems gone in 9.0/los 16.0 -->
+<!--    <project path="external/fuse" name="platfrom/external/fuse" remote="aosp" /> -->
     <project path="external/giflib" name="platform/external/giflib" groups="pdk-cw-fs" remote="aosp" />
     <project path="external/gptfdisk" name="android_external_gptfdisk" groups="pdk" remote="los" />
 <!-- Seems gtest is gone in 9.0 -->
@@ -176,12 +177,13 @@
     <project path="hardware/invensense" name="platform/hardware/invensense" groups="invensense" remote="aosp" />
     <project path="hardware/libhardware" name="herrie82/android_hardware_libhardware" groups="pdk" remote="hal" />
 <!-- For below need to check if we need the vibrator bits. AOSP claims it shouldn't be needed as per https://github.com/Halium/android_hardware_libhardware_legacy/commit/efcc15accd190e527dfaaace7f05906b1c4b334b but this commit was reversed in 7.1 for some reason --> 
+<!-- 8937 seems gone in 9.0 -->
     <project path="hardware/libhardware_legacy" name="android_hardware_libhardware_legacy" groups="pdk" remote="los" />
     <project path="hardware/marvell/bt" name="platform/hardware/marvell/bt" groups="marvell_bt" remote="aosp" />
     <project path="hardware/qcom/audio/default" name="android_hardware_qcom_audio" groups="qcom,qcom_audio" revision="lineage-16.0" remote="los" />
     <project path="hardware/qcom/audio-caf/apq8084" name="android_hardware_qcom_audio" groups="qcom,qcom_audio" revision="lineage-16.0-caf-8084" remote="los" />
     <project path="hardware/qcom/audio-caf/msm8916" name="android_hardware_qcom_audio" groups="qcom,qcom_audio" revision="lineage-16.0-caf-8916" remote="los" />
-    <project path="hardware/qcom/audio-caf/msm8937" name="android_hardware_qcom_audio" groups="qcom,qcom_audio" revision="lineage-16.0-caf-8937" remote="los" />
+<!--    <project path="hardware/qcom/audio-caf/msm8937" name="android_hardware_qcom_audio" groups="qcom,qcom_audio" revision="lineage-16.0-caf-8937" remote="los" /> -->
     <project path="hardware/qcom/audio-caf/msm8952" name="android_hardware_qcom_audio" groups="qcom,qcom_audio" revision="lineage-16.0-caf-8952" remote="los" />
     <project path="hardware/qcom/audio-caf/msm8960" name="android_hardware_qcom_audio" groups="qcom,qcom_audio" revision="lineage-16.0-caf-8960" remote="los" />
     <project path="hardware/qcom/audio-caf/msm8974" name="android_hardware_qcom_audio" groups="qcom,qcom_audio" revision="lineage-16.0-caf-8974" remote="los" />
@@ -195,7 +197,7 @@
     <project path="hardware/qcom/display" name="android_hardware_qcom_display" groups="pdk,qcom,qcom_display" revision="lineage-16.0" remote="los" />
     <project path="hardware/qcom/display-caf/apq8084" name="android_hardware_qcom_display" groups="pdk,qcom,qcom_display" revision="lineage-16.0-caf-8084" remote="los" />
     <project path="hardware/qcom/display-caf/msm8916" name="android_hardware_qcom_display" groups="pdk,qcom,qcom_display" revision="lineage-16.0-caf-8916" remote="los" />
-    <project path="hardware/qcom/display-caf/msm8937" name="android_hardware_qcom_display" groups="pdk,qcom,qcom_display" revision="lineage-16.0-caf-8937" remote="los" />
+<!--    <project path="hardware/qcom/display-caf/msm8937" name="android_hardware_qcom_display" groups="pdk,qcom,qcom_display" revision="lineage-16.0-caf-8937" remote="los" /> -->
     <project path="hardware/qcom/display-caf/msm8952" name="android_hardware_qcom_display" groups="pdk,qcom,qcom_display" revision="lineage-16.0-caf-8952" remote="los" />
     <project path="hardware/qcom/display-caf/msm8960" name="android_hardware_qcom_display" groups="pdk,qcom,qcom_display" revision="lineage-16.0-caf-8960" remote="los" />
     <project path="hardware/qcom/display-caf/msm8974" name="android_hardware_qcom_display" groups="pdk,qcom,qcom_display" revision="lineage-16.0-caf-8974" remote="los" />
@@ -208,7 +210,7 @@
     <project path="hardware/qcom/media" name="android_hardware_qcom_media" groups="qcom" revision="lineage-16.0" remote="los" />
     <project path="hardware/qcom/media-caf/apq8084" name="android_hardware_qcom_media" groups="qcom" revision="lineage-16.0-caf-8084" remote="los" />
     <project path="hardware/qcom/media-caf/msm8916" name="android_hardware_qcom_media" groups="qcom" revision="lineage-16.0-caf-8916" remote="los" />
-    <project path="hardware/qcom/media-caf/msm8937" name="android_hardware_qcom_media" groups="qcom" revision="lineage-16.0-caf-8937" remote="los" />
+<!--    <project path="hardware/qcom/media-caf/msm8937" name="android_hardware_qcom_media" groups="qcom" revision="lineage-16.0-caf-8937" remote="los" /> -->
     <project path="hardware/qcom/media-caf/msm8952" name="android_hardware_qcom_media" groups="qcom" revision="lineage-16.0-caf-8952" remote="los" />
     <project path="hardware/qcom/media-caf/msm8960" name="android_hardware_qcom_media" groups="qcom" revision="halium-7.1-caf-8960" remote="los" />
     <project path="hardware/qcom/media-caf/msm8974" name="android_hardware_qcom_media" groups="qcom" revision="lineage-16.0-caf-8974" remote="los" />
