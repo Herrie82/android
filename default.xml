@@ -69,10 +69,11 @@
     <project path="external/flac" name="platform/external/flac" groups="pdk" remote="aosp" />
     <project path="external/freetype" name="platform/external/freetype" groups="pdk" remote="aosp" />
     <project path="external/fsck_msdos" name="android_external_fsck_msdos" groups="pdk-cw-fs" remote="los" />
-    <project path="external/fuse" name="android_external_fuse" remote="los" />
+    <project path="external/fuse" name="platfrom/external/fuse" remote="aosp" />
     <project path="external/giflib" name="platform/external/giflib" groups="pdk-cw-fs" remote="aosp" />
     <project path="external/gptfdisk" name="android_external_gptfdisk" groups="pdk" remote="los" />
-    <project path="external/gtest" name="platform/external/gtest" groups="pdk" remote="aosp" />
+<!-- Seems gtest is gone in 9.0 -->
+<!--    <project path="external/gtest" name="platform/external/gtest" groups="pdk" remote="aosp" /> -->
     <project path="external/harfbuzz_ng" name="platform/external/harfbuzz_ng" groups="pdk-cw-fs" remote="aosp" />
     <project path="external/icu" name="android_external_icu" groups="pdk" remote="los" />
     <project path="external/iproute2" name="platform/external/iproute2" groups="pdk" remote="aosp" />  
@@ -110,7 +111,7 @@
     <project path="external/libyuv" name="platform/external/libyuv" groups="pdk,libyuv" remote="aosp" />
     <project path="external/llvm" name="platform/external/llvm" groups="pdk" remote="aosp" />
     <project path="external/lz4" name="platform/external/lz4" remote="aosp" />
-    <project path="external/lzma" name="android_external_lzma" remote="los" />
+    <project path="external/lzma" name="platform/external/lzma" remote="aosp" />
     <project path="external/mdnsresponder" name="platform/external/mdnsresponder" groups="pdk" remote="aosp" />
     <project path="external/minijail" name="platform/external/minijail" groups="pdk" remote="aosp" />
     <project path="external/mksh" name="android_external_mksh" groups="pdk" remote="los" />
@@ -221,7 +222,7 @@
 <!-- omap3/omap4 doesn't exist anymore for 9.0 -->
 <!--    <project path="hardware/ti/omap3" name="platform/hardware/ti/omap3" groups="omap3" remote="aosp" /> -->
 <!--    <project path="hardware/ti/omap4-aah" name="platform/hardware/ti/omap4-aah" groups="omap4-aah" remote="aosp" /> -->
-    <project path="hardware/ti/omap4xxx" name="android_hardware_ti_omap4xxx" groups="omap4" remote="los" />
+<!--    <project path="hardware/ti/omap4xxx" name="android_hardware_ti_omap4xxx" groups="omap4" remote="los" /> -->
 
     <project path="libcore" name="herrie82/android_libcore" groups="pdk" remote="hal" />
 
@@ -231,7 +232,7 @@
 <!--    <project path="prebuilts/clang/linux-x86/host/3.6" name="platform/prebuilts/clang/linux-x86/host/3.6" groups="pdk,linux" clone-depth="1" remote="aosp" /> -->
     <project path="prebuilts/clang/host/linux-x86" name="platform/prebuilts/clang/host/linux-x86" groups="pdk" clone-depth="1" remote="aosp" />
     <project path="prebuilts/gcc/linux-x86/aarch64/aarch64-linux-android-4.9" name="platform/prebuilts/gcc/linux-x86/aarch64/aarch64-linux-android-4.9" groups="pdk,linux,arm" remote="aosp" clone-depth="1" />
-    <project path="prebuilts/gcc/linux-x86/arm/arm-eabi-4.8" name="platform/prebuilts/gcc/linux-x86/arm/arm-eabi-4.8" groups="pdk,linux,arm" clone-depth="1" remote="aosp" />
+<!--    <project path="prebuilts/gcc/linux-x86/arm/arm-eabi-4.8" name="platform/prebuilts/gcc/linux-x86/arm/arm-eabi-4.8" groups="pdk,linux,arm" clone-depth="1" remote="aosp" /> -->
     <project path="prebuilts/gcc/linux-x86/arm/arm-linux-androideabi-4.9" name="platform/prebuilts/gcc/linux-x86/arm/arm-linux-androideabi-4.9" groups="pdk,linux,arm" remote="aosp" clone-depth="1" />
 <!-- Seems that 2.11-4.8 is no longer needed -->
 <!--    <project path="prebuilts/gcc/linux-x86/host/x86_64-linux-glibc2.11-4.8" name="platform/prebuilts/gcc/linux-x86/host/x86_64-linux-glibc2.11-4.8" groups="pdk,linux" clone-depth="1" remote="aosp" /> -->
@@ -268,7 +269,7 @@
     <project path="vendor/qcom/opensource/cryptfs_hw" name="android_vendor_qcom_opensource_cryptfs_hw" groups="qcom" remote="los" />
     <project path="vendor/qcom/opensource/dataservices" name="android_vendor_qcom_opensource_dataservices" groups="qcom" remote="los" />
 
-    <project path="halium/audioflingerglue" name="Halium/audioflingerglue" remote="hal" />
+    <project path="halium/audioflingerglue" name="Halium/audioflingerglue" revision="refs/heads/halium-7.1" remote="hal" />
     <project path="halium/devices" name="herrie82/halium-devices" remote="hal" />
     <project path="halium/halium-boot" name="Halium/halium-boot" remote="hal" revision="master" />
     <project path="halium/hybris-boot" name="Halium/hybris-boot" remote="hal" revision="refs/heads/master" />
