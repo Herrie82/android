@@ -44,7 +44,8 @@
 
     <project path="device/google/contexthub" name="device/google/contexthub" groups="device,marlin,pdk" remote="aosp" />
     <project path="device/qcom/sepolicy" name="android_device_qcom_sepolicy" groups="qcom" remote="los" />
-    <project path="device/qcom/common" name="android_device_qcom_common" groups="qcom" remote="los" />
+<!-- seems qcom_common is not longer available in 9.0 -->
+<!--    <project path="device/qcom/common" name="android_device_qcom_common" groups="qcom" remote="los" /> -->
 
     <project path="external/aac" name="platform/external/aac" groups="pdk" remote="aosp" />
     <project path="external/ant-wireless/antradio-library" name="android_external_ant-wireless_antradio-library" remote="los" />
@@ -74,7 +75,7 @@
     <project path="external/gtest" name="platform/external/gtest" groups="pdk" remote="aosp" />
     <project path="external/harfbuzz_ng" name="platform/external/harfbuzz_ng" groups="pdk-cw-fs" remote="aosp" />
     <project path="external/icu" name="android_external_icu" groups="pdk" remote="los" />
-    <project path="external/iproute2" name="android_external_iproute2" groups="pdk" remote="los" />  
+    <project path="external/iproute2" name="platform/external/iproute2" groups="pdk" remote="aosp" />  
     <project path="external/iptables" name="platform/external/iptables" groups="pdk" remote="aosp" /> 
     <project path="external/jemalloc" name="platform/external/jemalloc" groups="pdk,flo"  remote="aosp" />
 <!-- Seems jhead is no longer needed -->
@@ -130,9 +131,9 @@
     <project path="external/speex" name="platform/external/speex" groups="pdk" remote="aosp" />
     <project path="external/sqlite" name="platform/external/sqlite" groups="pdk" remote="aosp" />
     <project path="external/squashfs-tools" name="platform/external/squashfs-tools" groups="pdk" remote="aosp" />
-<!-- seems stagefright-plugins is no longer needed -->
+<!-- seems stagefright-plugins and stlport are no longer needed -->
 <!--    <project path="external/stagefright-plugins" name="android_external_stagefright-plugins" remote="los" /> -->
-    <project path="external/stlport" name="android_external_stlport" remote="los" />
+<!--    <project path="external/stlport" name="android_external_stlport" remote="los" /> -->
     <project path="external/strace" name="platform/external/strace" groups="pdk-cw-fs" remote="aosp" />
     <project path="external/tinyalsa" name="platform/external/tinyalsa" groups="pdk" remote="aosp" />
     <project path="external/tinycompress" name="android_external_tinycompress" groups="pdk" remote="los" />
@@ -141,7 +142,7 @@
     <project path="external/vulkan-validation-layers" name="platform/external/vulkan-validation-layers" remote="aosp" />
     <project path="external/webp" name="platform/external/webp" groups="pdk-cw-fs" remote="aosp" />
     <project path="external/webrtc" name="platform/external/webrtc" groups="pdk" remote="aosp" />
-    <project path="external/wpa_supplicant_8" name="platform/external_wpa_supplicant_8" groups="pdk" remote="aosp" />
+    <project path="external/wpa_supplicant_8" name="platform/external/wpa_supplicant_8" groups="pdk" remote="aosp" />
     <project path="external/zlib" name="android_external_zlib" groups="pdk" remote="los" />
     <project path="external/zopfli" name="platform/external/zopfli" groups="pdk-cw-fs" remote="aosp" />
 
@@ -176,7 +177,7 @@
 <!-- For below need to check if we need the vibrator bits. AOSP claims it shouldn't be needed as per https://github.com/Halium/android_hardware_libhardware_legacy/commit/efcc15accd190e527dfaaace7f05906b1c4b334b but this commit was reversed in 7.1 for some reason --> 
     <project path="hardware/libhardware_legacy" name="android_hardware_libhardware_legacy" groups="pdk" remote="los" />
     <project path="hardware/marvell/bt" name="platform/hardware/marvell/bt" groups="marvell_bt" remote="aosp" />
-    <project path="hardware/qcom/audio/default" name="android_hardware_qcom_audio" groups="qcom,qcom_audio" remote="los" />
+    <project path="hardware/qcom/audio/default" name="android_hardware_qcom_audio" groups="qcom,qcom_audio" revision="lineage-16.0" remote="los" />
     <project path="hardware/qcom/audio-caf/apq8084" name="android_hardware_qcom_audio" groups="qcom,qcom_audio" revision="lineage-16.0-caf-8084" remote="los" />
     <project path="hardware/qcom/audio-caf/msm8916" name="android_hardware_qcom_audio" groups="qcom,qcom_audio" revision="lineage-16.0-caf-8916" remote="los" />
     <project path="hardware/qcom/audio-caf/msm8937" name="android_hardware_qcom_audio" groups="qcom,qcom_audio" revision="lineage-16.0-caf-8937" remote="los" />
@@ -190,7 +191,7 @@
     <project path="hardware/qcom/bt" name="android_hardware_qcom_bt" groups="qcom" remote="los" />
     <project path="hardware/qcom/bt-caf" name="android_hardware_qcom_bt" groups="qcom" revision="lineage-16.0-caf" remote="los" />
     <project path="hardware/qcom/camera" name="android_hardware_qcom_camera" groups="qcom" remote="los" />
-    <project path="hardware/qcom/display" name="android_hardware_qcom_display" groups="pdk,qcom,qcom_display" remote="los" />
+    <project path="hardware/qcom/display" name="android_hardware_qcom_display" groups="pdk,qcom,qcom_display" revision="lineage-16.0" remote="los" />
     <project path="hardware/qcom/display-caf/apq8084" name="android_hardware_qcom_display" groups="pdk,qcom,qcom_display" revision="lineage-16.0-caf-8084" remote="los" />
     <project path="hardware/qcom/display-caf/msm8916" name="android_hardware_qcom_display" groups="pdk,qcom,qcom_display" revision="lineage-16.0-caf-8916" remote="los" />
     <project path="hardware/qcom/display-caf/msm8937" name="android_hardware_qcom_display" groups="pdk,qcom,qcom_display" revision="lineage-16.0-caf-8937" remote="los" />
@@ -203,7 +204,7 @@
     <project path="hardware/qcom/fm" name="android_hardware_qcom_fm" groups="qcom,qcom_fm" remote="los" />
     <project path="hardware/qcom/gps" name="android_hardware_qcom_gps" groups="qcom,qcom_gps" remote="los" />
     <project path="hardware/qcom/keymaster" name="android_hardware_qcom_keymaster" groups="qcom,qcom_keymaster" remote="los" />
-    <project path="hardware/qcom/media" name="android_hardware_qcom_media" groups="qcom" remote="los" />
+    <project path="hardware/qcom/media" name="android_hardware_qcom_media" groups="qcom" revision="lineage-16.0" remote="los" />
     <project path="hardware/qcom/media-caf/apq8084" name="android_hardware_qcom_media" groups="qcom" revision="lineage-16.0-caf-8084" remote="los" />
     <project path="hardware/qcom/media-caf/msm8916" name="android_hardware_qcom_media" groups="qcom" revision="lineage-16.0-caf-8916" remote="los" />
     <project path="hardware/qcom/media-caf/msm8937" name="android_hardware_qcom_media" groups="qcom" revision="lineage-16.0-caf-8937" remote="los" />
@@ -217,9 +218,9 @@
     <project path="hardware/qcom/wlan-caf" name="android_hardware_qcom_wlan" groups="qcom_wlan" revision="lineage-16.0-caf" remote="los" />
     <project path="hardware/ril" name="android_hardware_ril" groups="pdk" remote="los" />
     <project path="hardware/ril-caf" name="android_hardware_ril" groups="pdk" revision="lineage-16.0-caf" remote="los" />
-<!-- omap3 doesn't exist anymore for 9.0 -->
+<!-- omap3/omap4 doesn't exist anymore for 9.0 -->
 <!--    <project path="hardware/ti/omap3" name="platform/hardware/ti/omap3" groups="omap3" remote="aosp" /> -->
-    <project path="hardware/ti/omap4-aah" name="platform/hardware/ti/omap4-aah" groups="omap4-aah" remote="aosp" />
+<!--    <project path="hardware/ti/omap4-aah" name="platform/hardware/ti/omap4-aah" groups="omap4-aah" remote="aosp" /> -->
     <project path="hardware/ti/omap4xxx" name="android_hardware_ti_omap4xxx" groups="omap4" remote="los" />
 
     <project path="libcore" name="herrie82/android_libcore" groups="pdk" remote="hal" />
@@ -236,7 +237,7 @@
 <!--    <project path="prebuilts/gcc/linux-x86/host/x86_64-linux-glibc2.11-4.8" name="platform/prebuilts/gcc/linux-x86/host/x86_64-linux-glibc2.11-4.8" groups="pdk,linux" clone-depth="1" remote="aosp" /> -->
     <project path="prebuilts/gcc/linux-x86/host/x86_64-linux-glibc2.15-4.8" name="platform/prebuilts/gcc/linux-x86/host/x86_64-linux-glibc2.15-4.8" groups="pdk,linux" clone-depth="1" remote="aosp" />
     <project path="prebuilts/gcc/linux-x86/host/x86_64-w64-mingw32-4.8" name="platform/prebuilts/gcc/linux-x86/host/x86_64-w64-mingw32-4.8" groups="pdk-fs" clone-depth="1" remote="aosp" />
-    <project path="prebuilts/gcc/linux-x86/x86/x86_64-linux-android-4.9" name="android_prebuilts_gcc_linux-x86_x86_x86_64-linux-android-4.9" groups="pdk,linux,x86" remote="los" clone-depth="1" />
+    <project path="prebuilts/gcc/linux-x86/x86/x86_64-linux-android-4.9" name="platform/prebuilts/gcc/linux-x86/x86/x86_64-linux-android-4.9" groups="pdk,linux,x86" remote="aosp" clone-depth="1" />
     <project path="prebuilts/misc" name="platform/prebuilts/misc" groups="pdk" clone-depth="1" remote="aosp" />
     <project path="prebuilts/ndk" name="platform/prebuilts/ndk" groups="pdk" clone-depth="1" remote="aosp" />
 <!-- Seems ninja is no longer required -->
@@ -251,8 +252,8 @@
     <project path="system/core" name="herrie82/android_system_core" groups="pdk" remote="hal" />
     <project path="system/extras" name="android_system_extras" groups="pdk" remote="los" />
     <project path="system/gatekeeper" name="platform/system/gatekeeper" groups="pdk" remote="aosp" />
-    <project path="system/keymaster" name="android_system_keymaster" groups="pdk" remote="los" />
-    <project path="system/media" name="android_system_media" groups="pdk" remote="los" />
+    <project path="system/keymaster" name="platform/system/keymaster" groups="pdk" remote="aosp" />
+    <project path="system/media" name="platform/system/media" groups="pdk" remote="aosp" />
     <project path="system/netd" name="android_system_netd" groups="pdk" remote="los" />
     <project path="system/qcom" name="android_system_qcom" groups="pdk" remote="los" />
     <!-- Below might need patching similar to https://github.com/Halium/android_system_security/commit/8b797f1126177aa0c478c2b67bddeb0f2d594c9a in order to remove the keystore_cli_v2 -->
