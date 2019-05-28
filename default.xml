@@ -3,7 +3,7 @@
     <remote name="aosp"
             fetch="https://android.googlesource.com"
             review="android-review.googlesource.com"
-            revision="refs/tags/android-android-9.0.0_r39" />
+            revision="refs/tags/android-9.0.0_r39" />
 
     <remote name="los"
             fetch="https://github.com/LineageOS"
@@ -89,7 +89,7 @@
     <project path="external/libjpeg-turbo" name="platform/external/libjpeg-turbo" groups="pdk" remote="aosp" />
     <project path="external/liblzf" name="platform/external/liblzf" groups="pdk" />
     <project path="external/libnetfilter_conntrack" name="android_external_libnetfilter_conntrack" remote="los" />
-    <project path="external/libnfnetlink" name="android_external_libnfnetlink" remote="los" />
+    <project path="external/libnfnetlink" name="platform/external/libnfnetlink" remote="aosp" />
     <project path="external/libnl" name="platform/external/libnl" groups="pdk" />
     <project path="external/libogg" name="platform/external/libogg" groups="pdk" />
     <project path="external/libopus" name="platform/external/libopus" groups="pdk" />
@@ -135,7 +135,7 @@
     <project path="external/vulkan-validation-layers" name="platform/external/vulkan-validation-layers" remote="aosp" />
     <project path="external/webp" name="platform/external/webp" groups="pdk-cw-fs" />
     <project path="external/webrtc" name="platform/external/webrtc" groups="pdk" />
-    <project path="external/wpa_supplicant_8" name="android_external_wpa_supplicant_8" groups="pdk" remote="los" />
+    <project path="external/wpa_supplicant_8" name="platform/external_wpa_supplicant_8" groups="pdk" remote="aosp" />
     <project path="external/zlib" name="android_external_zlib" groups="pdk" remote="los" />
     <project path="external/zopfli" name="platform/external/zopfli" groups="pdk-cw-fs" />
 
