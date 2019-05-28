@@ -48,7 +48,7 @@
 
     <project path="external/aac" name="platform/external/aac" groups="pdk" remote="aosp" />
     <project path="external/ant-wireless/antradio-library" name="android_external_ant-wireless_antradio-library" remote="los" />
-    <project path="external/boringssl" name="android_external_boringssl" groups="pdk" remote="los" />
+    <project path="external/boringssl" name="platform/external/boringssl" groups="pdk" remote="aosp" />
 <!-- Seems bison is no longer needed -->
 <!--    <project path="external/bison" name="platform/external/bison" groups="pdk" remote="aosp" /> -->
     <project path="external/bson" name="android_external_bson" remote="los" />
@@ -65,7 +65,7 @@
     <project path="external/expat" name="platform/external/expat" groups="pdk" remote="aosp" />
     <project path="external/f2fs-tools" name="android_external_f2fs-tools" groups="pdk" remote="los" />
     <project path="external/fec" name="platform/external/fec" groups="pdk" remote="aosp" />
-    <project path="external/flac" name="android_external_flac" groups="pdk" remote="los" />
+    <project path="external/flac" name="platform/external/flac" groups="pdk" remote="aosp" />
     <project path="external/freetype" name="platform/external/freetype" groups="pdk" remote="aosp" />
     <project path="external/fsck_msdos" name="android_external_fsck_msdos" groups="pdk-cw-fs" remote="los" />
     <project path="external/fuse" name="android_external_fuse" remote="los" />
@@ -76,7 +76,7 @@
     <project path="external/icu" name="android_external_icu" groups="pdk" remote="los" />
     <project path="external/iproute2" name="android_external_iproute2" groups="pdk" remote="los" />  
     <project path="external/iptables" name="platform/external/iptables" groups="pdk" remote="aosp" /> 
-    <project path="external/jemalloc" name="android_external_jemalloc" remote="los" groups="pdk,flo" />
+    <project path="external/jemalloc" name="platform/external/jemalloc" groups="pdk,flo"  remote="aosp" />
 <!-- Seems jhead is no longer needed -->
 <!--    <project path="external/jhead" name="platform/external/jhead" groups="pdk" remote="aosp" revision="refs/tags/android-7.1.2_r33" /> -->
     <project path="external/jsmn" name="platform/external/jsmn" groups="pdk" remote="aosp" />
@@ -99,7 +99,8 @@
     <project path="external/libopus" name="platform/external/libopus" groups="pdk" remote="aosp" />
     <project path="external/libpcap" name="platform/external/libpcap" groups="pdk" remote="aosp" />
     <project path="external/libpng" name="platform/external/libpng" groups="pdk" remote="aosp" />
-    <project path="external/libselinux" name="android_external_libselinux" remote="los" />
+<!-- seems libselinux is no longer needed -->
+<!--    <project path="external/libselinux" name="android_external_libselinux" remote="los" /> -->
     <project path="external/libtar" name="android_external_libtar" remote="los" />
     <project path="external/libunwind" name="platform/external/libunwind" groups="pdk" remote="aosp" />
     <project path="external/libunwind_llvm" name="platform/external/libunwind_llvm" groups="pdk" remote="aosp" />
@@ -129,7 +130,8 @@
     <project path="external/speex" name="platform/external/speex" groups="pdk" remote="aosp" />
     <project path="external/sqlite" name="platform/external/sqlite" groups="pdk" remote="aosp" />
     <project path="external/squashfs-tools" name="platform/external/squashfs-tools" groups="pdk" remote="aosp" />
-    <project path="external/stagefright-plugins" name="android_external_stagefright-plugins" remote="los" />
+<!-- seems stagefright-plugins is no longer needed -->
+<!--    <project path="external/stagefright-plugins" name="android_external_stagefright-plugins" remote="los" /> -->
     <project path="external/stlport" name="android_external_stlport" remote="los" />
     <project path="external/strace" name="platform/external/strace" groups="pdk-cw-fs" remote="aosp" />
     <project path="external/tinyalsa" name="platform/external/tinyalsa" groups="pdk" remote="aosp" />
@@ -160,16 +162,16 @@
     <project path="hardware/intel/common/bd_prov" name="platform/hardware/intel/common/bd_prov" groups="intel" remote="aosp" />
     <project path="hardware/intel/common/libmix" name="android_hardware_intel_common_libmix" groups="intel" remote="los" />
     <project path="hardware/intel/common/libstagefrighthw" name="platform/hardware/intel/common/libstagefrighthw" groups="intel" remote="aosp" />
-    <project path="hardware/intel/common/libva" name="android_hardware_intel_common_libva" groups="intel" remote="los" />
-    <project path="hardware/intel/common/libwsbm" name="android_hardware_intel_common_libwsbm" groups="intel" remote="los" />
-    <project path="hardware/intel/common/omx-components" name="/platform/hardware/intel/common/omx-components" groups="intel" remote="aosp" />
+    <project path="hardware/intel/common/libva" name="platform/hardware/intel/common/libva" groups="intel" remote="aosp" />
+    <project path="hardware/intel/common/libwsbm" name="platform/hardware/intel/common/libwsbm" groups="intel" remote="aosp" />
+    <project path="hardware/intel/common/omx-components" name="platform/hardware/intel/common/omx-components" groups="intel" remote="aosp" />
     <project path="hardware/intel/common/utils" name="android_hardware_intel_common_utils" groups="intel" remote="los" />
     <project path="hardware/intel/common/wrs_omxil_core" name="platform/hardware/intel/common/wrs_omxil_core" groups="intel" remote="aosp" />
     <project path="hardware/intel/img/hwcomposer" name="android_hardware_intel_img_hwcomposer" groups="intel" remote="los" />
-    <project path="hardware/intel/img/psb_headers" name="android_hardware_intel_img_psb_headers" groups="intel" remote="los" />
-    <project path="hardware/intel/img/psb_video" name="android_hardware_intel_img_psb_video" groups="intel" remote="los" />
+    <project path="hardware/intel/img/psb_headers" name="platform/hardware/intel/img/psb_headers" groups="intel" remote="aosp" />
+    <project path="hardware/intel/img/psb_video" name="platform/hardware/intel/img/psb_video" groups="intel" remote="aosp" />
     <project path="hardware/intel/sensors" name="platform/hardware/intel/sensors" groups="intel_sensors" remote="aosp" />
-    <project path="hardware/invensense" name="android_hardware_invensense" groups="invensense" remote="los" />
+    <project path="hardware/invensense" name="platform/hardware/invensense" groups="invensense" remote="aosp" />
     <project path="hardware/libhardware" name="herrie82/android_hardware_libhardware" groups="pdk" remote="hal" />
 <!-- For below need to check if we need the vibrator bits. AOSP claims it shouldn't be needed as per https://github.com/Halium/android_hardware_libhardware_legacy/commit/efcc15accd190e527dfaaace7f05906b1c4b334b but this commit was reversed in 7.1 for some reason --> 
     <project path="hardware/libhardware_legacy" name="android_hardware_libhardware_legacy" groups="pdk" remote="los" />
@@ -215,7 +217,8 @@
     <project path="hardware/qcom/wlan-caf" name="android_hardware_qcom_wlan" groups="qcom_wlan" revision="lineage-16.0-caf" remote="los" />
     <project path="hardware/ril" name="android_hardware_ril" groups="pdk" remote="los" />
     <project path="hardware/ril-caf" name="android_hardware_ril" groups="pdk" revision="lineage-16.0-caf" remote="los" />
-    <project path="hardware/ti/omap3" name="platform/hardware/ti/omap3" groups="omap3" remote="aosp" />
+<!-- omap3 doesn't exist anymore for 9.0 -->
+<!--    <project path="hardware/ti/omap3" name="platform/hardware/ti/omap3" groups="omap3" remote="aosp" /> -->
     <project path="hardware/ti/omap4-aah" name="platform/hardware/ti/omap4-aah" groups="omap4-aah" remote="aosp" />
     <project path="hardware/ti/omap4xxx" name="android_hardware_ti_omap4xxx" groups="omap4" remote="los" />
 
@@ -226,9 +229,9 @@
 <!-- Seems no longer needed -->
 <!--    <project path="prebuilts/clang/linux-x86/host/3.6" name="platform/prebuilts/clang/linux-x86/host/3.6" groups="pdk,linux" clone-depth="1" remote="aosp" /> -->
     <project path="prebuilts/clang/host/linux-x86" name="platform/prebuilts/clang/host/linux-x86" groups="pdk" clone-depth="1" remote="aosp" />
-    <project path="prebuilts/gcc/linux-x86/aarch64/aarch64-linux-android-4.9" name="android_prebuilts_gcc_linux-x86_aarch64_aarch64-linux-android-4.9" groups="pdk,linux,arm" remote="los" clone-depth="1" />
+    <project path="prebuilts/gcc/linux-x86/aarch64/aarch64-linux-android-4.9" name="platform/prebuilts/gcc/linux-x86/aarch64/aarch64-linux-android-4.9" groups="pdk,linux,arm" remote="aosp" clone-depth="1" />
     <project path="prebuilts/gcc/linux-x86/arm/arm-eabi-4.8" name="platform/prebuilts/gcc/linux-x86/arm/arm-eabi-4.8" groups="pdk,linux,arm" clone-depth="1" remote="aosp" />
-    <project path="prebuilts/gcc/linux-x86/arm/arm-linux-androideabi-4.9" name="android_prebuilts_gcc_linux-x86_arm_arm-linux-androideabi-4.9" groups="pdk,linux,arm" remote="los" clone-depth="1" />
+    <project path="prebuilts/gcc/linux-x86/arm/arm-linux-androideabi-4.9" name="platform/prebuilts/gcc/linux-x86/arm/arm-linux-androideabi-4.9" groups="pdk,linux,arm" remote="aosp" clone-depth="1" />
 <!-- Seems that 2.11-4.8 is no longer needed -->
 <!--    <project path="prebuilts/gcc/linux-x86/host/x86_64-linux-glibc2.11-4.8" name="platform/prebuilts/gcc/linux-x86/host/x86_64-linux-glibc2.11-4.8" groups="pdk,linux" clone-depth="1" remote="aosp" /> -->
     <project path="prebuilts/gcc/linux-x86/host/x86_64-linux-glibc2.15-4.8" name="platform/prebuilts/gcc/linux-x86/host/x86_64-linux-glibc2.15-4.8" groups="pdk,linux" clone-depth="1" remote="aosp" />
