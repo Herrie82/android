@@ -150,7 +150,7 @@
 
     <project path="frameworks/av" name="platform/frameworks/av" groups="pdk" remote="aosp" />
 <!-- Might need to disable some more of the java stuff here -->
-    <project path="frameworks/base" name="herrie82/android_frameworks_base" groups="pdk-cw-fs" remote="hal" />
+    <project path="frameworks/base" name="herrie82/android_frameworks_base" groups="pdk-cw-fs" remote="hal" revision= "lineage-16.0" />
     <project path="frameworks/compile/libbcc" name="platform/frameworks/compile/libbcc" groups="pdk" remote="aosp" />
     <project path="frameworks/compile/slang" name="platform/frameworks/compile/slang" groups="pdk" remote="aosp" />
     <project path="frameworks/native" name="herrie82/android_frameworks_native" groups="pdk" remote="hal" />
